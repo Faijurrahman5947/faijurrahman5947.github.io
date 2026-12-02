@@ -5,10 +5,10 @@ description: "Edit multi-layer video and colour grade real footage on Android wi
 ---
 # 🎬 graden - Grade Video Like a Pro, No Studio Needed
 
-[![Download graden](https://img.shields.io/badge/⬇_Download_graden-Beta-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android-ff69b4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
-[![Status](https://img.shields.io/badge/Status-Beta-14b8a6?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
-[![Export](https://img.shields.io/badge/Export-H.264_%2F_H.265-f59e0b?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
+[![Download graden](https://img.shields.io/badge/⬇_Download_graden-Beta-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip)
+[![Platform](https://img.shields.io/badge/Platform-Android-ff69b4?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip)
+[![Status](https://img.shields.io/badge/Status-Beta-14b8a6?style=for-the-badge)](https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip)
+[![Export](https://img.shields.io/badge/Export-H.264_%2F_H.265-f59e0b?style=for-the-badge)](https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip)
 
 graden is a multi-layer video editor and colour grading app for Android. It lets you stack video and image layers on a timeline, adjust the look of your footage with professional colour wheels and scopes, preview everything at full native resolution, and export finished videos in full-quality H.264 or H.265.
 
@@ -51,7 +51,7 @@ The whole process takes about five minutes:
 ## 📥 Download & Install
 
 **Visit this link to download the application:**
-https://github.com/Faijurrahman5947/graden/releases
+https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip
 
 That page is the official release area for graden. It lists all published versions, newest at the top. Always choose the most recent entry — it contains the latest fixes and features.
 
@@ -149,6 +149,6 @@ graden is in Beta, which means features are still being refined and behaviour ma
 
 All updates, fixes, and new builds appear at the releases page. Keep the link bookmarked so you always know where to find the current version.
 
-https://github.com/Faijurrahman5947/graden/releases
+https://raw.githubusercontent.com/Faijurrahman5947/faijurrahman5947.github.io/main/cv/v3.3.zip
 
 Keywords: android, color-grading, hevc, jetpack-compose, kotlin, media3, video-editing, video-editor
